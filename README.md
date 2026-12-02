@@ -58,3 +58,7 @@ Start each notebook with a hidden setup cell so plots match the site:
 from lab import setup
 setup()
 ```
+
+## Data
+
+`us-cities.txt` is from [SecLists](https://github.com/danielmiessler/SecLists/blob/master/Miscellaneous/us-cities.txt) by Daniel Miessler, under the MIT License. Its license is in [data-licenses/SecLists-MIT.txt](data-licenses/SecLists-MIT.txt).

@@ -12,4 +12,5 @@ dependencies = [
     "nbclient",
     "nbformat",
     "numpy",
+    "torch>=2.15.0",
 ]
